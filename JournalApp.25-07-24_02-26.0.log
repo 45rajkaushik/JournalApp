@@ -1,0 +1,35 @@
+2025-07-24 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-07-24 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-07-24 INFO  com.example.MongoProj.JournalApp - Starting JournalApp using Java 17.0.12 with PID 213704 (D:\downloads\MongoProj\MongoProj\target\classes started by kaush in D:\downloads\MongoProj\MongoProj)
+2025-07-24 INFO  com.example.MongoProj.JournalApp - The following 1 profile is active: "dev"
+2025-07-24 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data MongoDB repositories in DEFAULT mode.
+2025-07-24 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 85 ms. Found 3 MongoDB repository interfaces.
+2025-07-24 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-07-24 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-07-24 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-07-24 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.42]
+2025-07-24 INFO  o.a.c.c.C.[.[localhost].[/app] - Initializing Spring embedded WebApplicationContext
+2025-07-24 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1811 ms
+2025-07-24 WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'userScheduler': Unsatisfied dependency expressed through field 'sentimentAnalysisService': No qualifying bean of type 'com.example.MongoProj.Service.SentimentAnalysisService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}
+2025-07-24 INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2025-07-24 INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-07-24 ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Field sentimentAnalysisService in com.example.MongoProj.Scheduler.UserScheduler required a bean of type 'com.example.MongoProj.Service.SentimentAnalysisService' that could not be found.
+
+The injection point has the following annotations:
+	- @org.springframework.beans.factory.annotation.Autowired(required=true)
+
+
+Action:
+
+Consider defining a bean of type 'com.example.MongoProj.Service.SentimentAnalysisService' in your configuration.
+

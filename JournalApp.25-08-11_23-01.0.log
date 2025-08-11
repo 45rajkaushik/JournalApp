@@ -1,0 +1,5 @@
+2025-08-11 INFO  o.s.d.m.core.convert.QueryMapper - Could not map 'User.email'; Maybe a fragment in 'String' is considered a simple type; Mapper continues with email
+2025-08-11 INFO  o.s.d.m.core.convert.QueryMapper - Could not map 'User.sentimentAnalysis'; Maybe a fragment in 'Boolean' is considered a simple type; Mapper continues with sentimentAnalysis
+2025-08-11 INFO  o.a.c.c.C.[.[localhost].[/app] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-11 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-11 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms

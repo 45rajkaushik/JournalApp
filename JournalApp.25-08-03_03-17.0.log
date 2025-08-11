@@ -1,0 +1,4 @@
+2025-08-03 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-03 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-08-03 INFO  com.example.MongoProj.JournalApp - Starting JournalApp using Java 17.0.12 with PID 146856 (D:\downloads\MongoProj\MongoProj\target\classes started by kaush in D:\downloads\MongoProj\MongoProj)
+2025-08-03 INFO  com.example.MongoProj.JournalApp - The following 1 profile is active: "dev"

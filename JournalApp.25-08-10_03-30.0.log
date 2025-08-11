@@ -1,0 +1,2 @@
+2025-08-10 INFO  o.s.d.m.core.convert.QueryMapper - Could not map 'User.email'; Maybe a fragment in 'String' is considered a simple type; Mapper continues with email
+2025-08-10 INFO  o.s.d.m.core.convert.QueryMapper - Could not map 'User.sentimentAnalysis'; Maybe a fragment in 'Boolean' is considered a simple type; Mapper continues with sentimentAnalysis

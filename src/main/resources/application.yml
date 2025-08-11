@@ -1,0 +1,49 @@
+spring:
+  security:
+    oauth2:
+      client:
+        registration:
+          google:
+            client-id: ${GOOGLE_CLIENT_ID}
+            client-secret: ${GOOGLE_CLIENT_SECRET}
+
+  servlet:
+    context-path: /app
+  application:
+    name: MongoProj
+
+  data:
+    mongodb:
+      uri: mongodb+srv://Raj:Rajinclassxii@cluster0.xc2drcf.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0
+      auto-index-creation: true
+      database: xyzDB
+    redis:
+      host: redis-10498.c83.us-east-1-2.ec2.redns.redis-cloud.com
+      port: 10498
+      password: g4YW2A480nJy04YvIaEabDw02nQ732MG
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: kaushikraj19032002@gmail.com
+    password: ${GMAIL_PASSWORD}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+server:
+  port: 8080
+  servlet:
+    context-path: /app
+
+weather:
+  api:
+    key: "0a55fe83ef322a4748574f8bf8fd4043"
+
+logging:
+  level:
+    org.springframework: INFO
+

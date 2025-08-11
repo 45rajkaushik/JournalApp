@@ -1,0 +1,25 @@
+2025-08-04 DEBUG o.s.data.mongodb.core.MongoTemplate - find using query: { "email" : { "$regularExpression" : { "pattern" : "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$", "options" : ""}}, "sentimentAnalysis" : true} fields: Document{{}} sort: null for class: class com.example.MongoProj.Entity.User in collection: user
+2025-08-04 DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'text/plain', given [*/*] and supported [text/plain, */*, application/json, application/*+json]
+2025-08-04 DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing ["Hi raj weather feels like 37"]
+2025-08-04 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-08-04 DEBUG o.s.b.a.ApplicationAvailabilityBean - Application availability state ReadinessState changed from ACCEPTING_TRAFFIC to REFUSING_TRAFFIC
+2025-08-04 DEBUG o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Closing org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@31024624, started on Mon Aug 04 15:16:55 IST 2025
+2025-08-04 DEBUG o.s.c.s.DefaultLifecycleProcessor - Stopping beans in phase 2147483647
+2025-08-04 DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2025-08-04 DEBUG o.s.c.s.DefaultLifecycleProcessor - Bean 'redisKeyValueAdapter' completed its stop procedure
+2025-08-04 DEBUG o.s.c.s.DefaultLifecycleProcessor - Stopping beans in phase 2147482623
+2025-08-04 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-04 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-08-04 DEBUG o.s.c.s.DefaultLifecycleProcessor - Bean 'webServerGracefulShutdown' completed its stop procedure
+2025-08-04 DEBUG o.s.c.s.DefaultLifecycleProcessor - Stopping beans in phase 2147481599
+2025-08-04 DEBUG o.s.c.s.DefaultLifecycleProcessor - Bean 'webServerStartStop' completed its stop procedure
+2025-08-04 DEBUG o.s.c.s.DefaultLifecycleProcessor - Stopping beans in phase 1073741823
+2025-08-04 DEBUG o.s.c.s.DefaultLifecycleProcessor - Bean 'applicationTaskExecutor' completed its stop procedure
+2025-08-04 DEBUG o.s.c.s.DefaultLifecycleProcessor - Bean 'taskScheduler' completed its stop procedure
+2025-08-04 DEBUG o.s.c.s.DefaultLifecycleProcessor - Stopping beans in phase 0
+2025-08-04 DEBUG o.s.c.s.DefaultLifecycleProcessor - Bean 'redisConnectionFactory' completed its stop procedure
+2025-08-04 DEBUG o.s.c.s.DefaultLifecycleProcessor - Stopping beans in phase -2147483647
+2025-08-04 DEBUG o.s.c.s.DefaultLifecycleProcessor - Bean 'springBootLoggingLifecycle' completed its stop procedure
+2025-08-04 DEBUG o.s.s.c.ThreadPoolTaskScheduler - Shutting down ExecutorService 'taskScheduler'
+2025-08-04 DEBUG o.s.b.f.s.DisposableBeanAdapter - Custom destroy method 'shutdown' on bean with name 'lettuceClientResources' completed asynchronously
+2025-08-04 DEBUG o.s.s.c.ThreadPoolTaskExecutor - Shutting down ExecutorService 'applicationTaskExecutor'

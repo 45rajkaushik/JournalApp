@@ -1,0 +1,4 @@
+2025-08-04 DEBUG o.s.data.mongodb.core.MongoTemplate - find using query: { "email" : { "$regularExpression" : { "pattern" : "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$", "options" : ""}}, "sentimentAnalysis" : true} fields: Document{{}} sort: null for class: class com.example.MongoProj.Entity.User in collection: user
+2025-08-04 DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'text/plain', given [*/*] and supported [text/plain, */*, application/json, application/*+json]
+2025-08-04 DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing ["Hi raj weather feels like 37"]
+2025-08-04 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK

@@ -1,0 +1,2 @@
+2025-08-04 DEBUG o.s.data.mongodb.core.MongoTemplate - find using query: { "email" : { "$regularExpression" : { "pattern" : "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$", "options" : ""}}, "sentimentAnalysis" : true} fields: Document{{}} sort: null for class: class com.example.MongoProj.Entity.User in collection: user
+2025-08-04 DEBUG o.s.d.r.core.RedisConnectionUtils - Fetching Redis Connection from RedisConnectionFactory

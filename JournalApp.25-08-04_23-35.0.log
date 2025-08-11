@@ -1,0 +1,1 @@
+2025-08-04 WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public org.springframework.http.ResponseEntity<?> com.example.MongoProj.Controller.PublicController.login(com.example.MongoProj.Entity.User)]

@@ -1,4 +1,0 @@
-2025-08-10 INFO  o.s.d.m.core.convert.QueryMapper - Could not map 'User.email'; Maybe a fragment in 'String' is considered a simple type; Mapper continues with email
-2025-08-10 INFO  o.s.d.m.core.convert.QueryMapper - Could not map 'User.sentimentAnalysis'; Maybe a fragment in 'Boolean' is considered a simple type; Mapper continues with sentimentAnalysis
-2025-08-10 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
-2025-08-10 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete

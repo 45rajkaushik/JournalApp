@@ -31,3 +31,19 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# IntelliJ project settings
+.idea/
+*.iml
+
+# Maven target folder
+target/
+
+# Log files
+*.log
+JournalApp*.log
+
+# OS system files
+.DS_Store
+Thumbs.db
+
